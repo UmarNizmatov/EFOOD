@@ -1,0 +1,16 @@
+import * as functions from "./functions.js";
+let number = prompt("Son krirting");
+console.log(functions.numberCheck(number));
+number = prompt("Son krirting");
+console.log(functions.EvenOdd(number));
+let age = prompt("Yoshingizni kiriting");
+console.log(functions.AgeCheck(age));
+let num1 = +prompt("Birinchi son kiriting");
+let num2 = +prompt("Ikkinchi son kiriting");
+console.log(functions.BiggestNumber(num1, num2));
+let degree = prompt("SGradus kiriting");
+console.log(functions.Degree(degree));
+let user_password = prompt("Parol kiriting");
+console.log(functions.PasswordCheck(user_password));
+let bal = prompt("Ballingizni kiriting");
+console.log(functions.BallCheck(bal));
